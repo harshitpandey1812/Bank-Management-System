@@ -1,0 +1,2 @@
+# Bank Management System
+The Bank Management Application is a C++-based software project developed to simulate basic banking operations using object-oriented programming and file handling concepts. The application enables users to create bank accounts, deposit money, withdraw funds, check account balances, and view customer details through a simple menu-driven interface. Customer information is stored securely in a binary file, ensuring that records remain available even after the program is closed.
